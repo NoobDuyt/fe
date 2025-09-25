@@ -22,6 +22,13 @@ const routes = [
         meta: { layout: 'cdio' },
     },
 
+
+    {
+        path: '/chat',
+        component: () => import('../components/Chat/index.vue'),
+        meta: { layout: 'cdio' },
+    },
+
     {
         path: '/:slug_danh_muc',
         component: () => import('../components/DanhSach/index.vue'),
